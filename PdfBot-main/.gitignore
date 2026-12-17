@@ -1,0 +1,26 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local vector database
+chroma_db/
+*.sqlite3
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log

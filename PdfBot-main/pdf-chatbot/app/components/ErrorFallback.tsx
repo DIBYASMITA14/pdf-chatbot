@@ -1,0 +1,14 @@
+export default function ErrorFallback({ error, resetErrorBoundary }: any) { 
+  return (
+    <div role="alert" className="p-4 text-red-500 bg-red-500/10 rounded-lg border border-red-500/20">
+      <p className="font-bold mb-2">Something went wrong:</p>
+      <pre className="text-xs mb-4 overflow-auto max-h-40">{error.message}</pre>
+      <button 
+        onClick={resetErrorBoundary}
+        className="px-4 py-2 bg-red-500 text-white rounded hover:bg-red-600 transition-colors"
+      >
+        Try again
+      </button>
+    </div>
+  ); 
+}
